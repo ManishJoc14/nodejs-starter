@@ -1,38 +1,46 @@
-# Express API Starter
+# Node.js Starter
 
-A TypeScript Express starter with Drizzle ORM, PostgreSQL, Zod validation, OpenAPI docs, Docker, ESLint, and Prettier.
+TypeScript Express starter with Drizzle ORM, PostgreSQL, Zod, OpenAPI docs, and Docker.
 
-## Setup
-
-1. Install dependencies:
+## Clone
 
 ```bash
-npm install
+git clone https://github.com/ManishJoc14/nodejs-starter.git
+cd nodejs-starter
 ```
 
-2. Create `.env` from `.env.example` and set real values:
+## Setup
 
 ```bash
 cp .env.example .env
 ```
 
-3. Start the app and database with Docker:
+## Run with Docker
 
 ```bash
 docker compose up --build
 ```
 
-The API runs on `http://localhost:4000` by default.
+API: http://localhost:4000
+Docs: http://localhost:4000/api/docs
+
+## Run locally (without Docker)
+
+```bash
+npm install
+npm run dev
+```
+
+Requires PostgreSQL running and `DATABASE_URL` set in `.env`.
 
 ## Scripts
 
-- `npm run dev` starts the development server.
-- `npm run build` compiles TypeScript.
-- `npm run typecheck` checks TypeScript without emitting files.
-- `npm run lint` runs ESLint.
-- `npm run format:check` checks Prettier formatting.
+- `npm run dev` – start dev server
+- `npm run build` – compile TypeScript
+- `npm test` – run tests
+- `npm run lint` – lint code
+- `npm run db:studio` – open Drizzle Studio
 
-## API Docs
+## License
 
-- OpenAPI JSON: `/api/openapi.json`
-- Swagger UI: `/api/docs`
+ISC
